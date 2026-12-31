@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SIRENE — Portail interne du port de Saint-Aubin · L'Affaire du 404</title>
+  <meta name="description" content="Portail interne SIRENE du port de Saint-Aubin : journal d'activité, annuaire, ordres de transfert et tickets de maintenance.">
+  <meta name="theme-color" content="#08101c">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/dossier.css">
+</head>
+<body class="site-body page-app">
+
+  <header class="site-nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="index.html" aria-label="L'Affaire du 404 — accueil">
+        <span class="brand-mark" aria-hidden="true">404</span>
+        <span class="brand-text"><strong>L'Affaire du 404</strong><small>Portail SIRENE</small></span>
+      </a>
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="telephone-c.html">← Téléphone C</a>
+        <a href="dossier.html">Dossier de synthèse</a>
+        <a href="regles.html">Règles</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <!-- Écran de connexion -->
+    <section class="sirene-login" id="sirene-login" hidden>
+      <div class="login-card">
+        <p class="login-kicker">Intranet · accès restreint</p>
+        <div class="login-logo" aria-hidden="true">SIRENE</div>
+        <h1>Portail interne du port de Saint-Aubin</h1>
+        <p class="login-sub">Système intégré de registre et d’exploitation. Toute consultation est horodatée et conservée dix ans.</p>
+        <form id="login-form" class="login-form" novalidate>
+          <label class="field">
+            <span>Identifiant de session</span>
+            <input type="text" id="login-id" name="identifiant" inputmode="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XX-0000" maxlength="12" required>
+          </label>
+          <label class="field">
+            <span>Code personnel</span>
+            <input type="password" id="login-code" name="code" inputmode="numeric" autocomplete="off" placeholder="••••" maxlength="8" required>
+          </label>
+          <p class="form-msg" id="login-msg" role="alert" aria-live="polite"></p>
+          <button type="submit" class="btn btn-primary login-submit">Se connecter</button>
+        </form>
+        <details class="login-help">
+          <summary>Identifiants introuvables ?</summary>
+          <p>Le portail n’accepte que la session d’un agent du port. L’identifiant et le code figurent dans les notes et le navigateur du téléphone de <strong>Marc Delaunay</strong> (téléphone C).</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- Session ouverte -->
+    <section class="sirene-app" id="sirene-app" hidden>
+      <div class="wrap sirene-top">
+        <div>
+          <p class="login-kicker">SIRENE · session ouverte</p>
+          <h1>Tableau de bord</h1>
+        </div>
+        <div class="sirene-session">
+          <span class="session-pill"><i></i> <span id="session-label">Session —</span></span>
+          <button type="button" class="btn-quiet" id="logout-btn">Fermer la session</button>
+        </div>
+      </div>
+
+      <div class="wrap sirene-tabs" role="tablist" aria-label="Rubriques SIRENE">
+        <button type="button" class="stab is-active" role="tab" aria-selected="true" data-tab="journal" id="tab-journal">Journal d’activité</button>
+        <button type="button" class="stab" role="tab" aria-selected="false" data-tab="annuaire" id="tab-annuaire">Annuaire</button>
+        <button type="button" class="stab" role="tab" aria-selected="false" data-tab="ot" id="tab-ot">OT-404</button>
+        <button type="button" class="stab" role="tab" aria-selected="false" data-tab="maintenance" id="tab-maintenance">M-2211</button>
+      </div>
+
+      <div class="wrap">
+        <div class="sirene-panel" id="panel-journal" role="tabpanel" aria-labelledby="tab-journal"></div>
+        <div class="sirene-panel" id="panel-annuaire" role="tabpanel" aria-labelledby="tab-annuaire" hidden></div>
+        <div class="sirene-panel" id="panel-ot" role="tabpanel" aria-labelledby="tab-ot" hidden></div>
+        <div class="sirene-panel" id="panel-maintenance" role="tabpanel" aria-labelledby="tab-maintenance" hidden></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="mini-footer">
+    <div class="wrap">
+      <p>SIRENE — portail fictif créé pour <strong>L’Affaire du 404</strong>. Données simulées. <a href="index.html">Accueil</a> · <a href="dossier.html">Dossier de synthèse</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/sirene.js"></script>
+</body>
+</html>

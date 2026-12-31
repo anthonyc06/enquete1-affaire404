@@ -1,0 +1,60 @@
+{
+  "clips": [
+    {
+      "id": "briefing",
+      "file": "briefing.mp3",
+      "voice": "female_07.wav",
+      "duration": 33.75,
+      "bytes": 405768,
+      "text": "Unité d'analyse numérique, briefing de six heures quarante. Cette nuit, au port de Saint-Aubin, le conteneur de scellés quatre cent quatre a été volé. Un agent de sécurité a été retrouvé sonné au quai sept. Trois téléphones ont été saisis : ceux de Léa Marchand, Karim Belkacem et Marc Delaunay. Le camion abandonné à la sortie sud transportait bien un conteneur marqué quatre cent quatre, mais il ne contenait que de vieux câbles. Les scellés, eux, ont disparu. Chacun de vous prend un téléphone. Vous avez jusqu'à la fin de la journée pour reconstituer la nuit, identifier le commanditaire et empêcher la remise. Ouvrez les scellés. Bonne chasse."
+    },
+    {
+      "id": "a-vm-ferrand",
+      "file": "a-vm-ferrand.mp3",
+      "voice": "female_01.wav",
+      "duration": 21.57,
+      "bytes": 259695,
+      "text": "Bonjour Léa, c'est Hélène Ferrand, direction des opérations du port. J'ai bien reçu votre dossier de transit pour le quai sept. Alors, on fait le point : l'audit de lundi est maintenu, et je conserve personnellement les pièces du dossier quatre cent quatre jusqu'à nouvel ordre. Ne mentionnez plus le quai sept dans vos échanges. Merci. Bonne journée."
+    },
+    {
+      "id": "a-client-vocal",
+      "file": "a-client-vocal.mp3",
+      "voice": "female_01.wav",
+      "duration": 15.92,
+      "bytes": 191988,
+      "text": "Alors, on fait le point, Léa. Le conteneur quatre cent quatre vaut beaucoup plus que des câbles pour certaines personnes. Vous n'avez pas besoin de savoir pourquoi. Faites votre travail, encaissez, et disparaissez dimanche. Je vous rappellerai pour la remise."
+    },
+    {
+      "id": "b-vm-bruno",
+      "file": "b-vm-bruno.mp3",
+      "voice": "male_03.wav",
+      "duration": 13.35,
+      "bytes": 161264,
+      "text": "Karim ? C'est Bruno, de la manutention. Écoute, je ne peux pas te parler longtemps. Ils ont changé l'heure. La remise, c'est dimanche, seize heures trente. Et pas le hangar nord, hein ! Le dépôt, tu sais lequel. Ne garde pas ce message. Brûle-le. Il faut que je raccroche."
+    },
+    {
+      "id": "b-vm-sofiane",
+      "file": "b-vm-sofiane.mp3",
+      "voice": "male_02.wav",
+      "duration": 7.62,
+      "bytes": 92303,
+      "text": "Allô, c'est Sofiane. Maman est inquiète, les gendarmes ont appelé à la maison ce matin. Rappelle-nous dès que tu peux. On t'aime."
+    },
+    {
+      "id": "b-memo-karim",
+      "file": "b-memo-karim.mp3",
+      "voice": "male_02.wav",
+      "duration": 17.67,
+      "bytes": 212988,
+      "text": "Bon... vingt-trois heures quatorze. C'est pas des palettes, c'est un conteneur entier. Le type du bureau m'a dit de prendre le quatre cent quatre, quai sept, et de sortir par le sud. Sauf que la barrière refuse le ticket. Léa répond plus. Si ça tourne mal, je laisse tout et je me tire. J'aurais jamais dû accepter."
+    },
+    {
+      "id": "c-vm-direction",
+      "file": "c-vm-direction.mp3",
+      "voice": "female_01.wav",
+      "duration": 15.0,
+      "bytes": 181016,
+      "text": "Marc ? Hélène Ferrand. Les caméras sont bien coupées, parfait. Ne retournez pas sur le quai numéro sept et ne parlez à personne du conteneur quatre cent quatre. La sécurité s'occupe du reste. On se reverra à l'audit. Bonne nuit."
+    }
+  ]
+}

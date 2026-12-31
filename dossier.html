@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dossier de synthèse — L'Affaire du 404</title>
+  <meta name="description" content="Dossier de synthèse de L'Affaire du 404 : composez le code de recoupement, répondez aux cinq questions et verrouillez l'accusation.">
+  <meta name="theme-color" content="#090d17">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/dossier.css">
+</head>
+<body class="site-body page-app">
+
+  <header class="site-nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="index.html" aria-label="L'Affaire du 404 — accueil">
+        <span class="brand-mark" aria-hidden="true">404</span>
+        <span class="brand-text"><strong>L'Affaire du 404</strong><small>Dossier de synthèse</small></span>
+      </a>
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="index.html#telephones">Téléphones</a>
+        <a href="sirene.html">Portail SIRENE</a>
+        <a href="regles.html">Règles</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <section class="dossier-hero">
+      <div class="wrap">
+        <p class="eyebrow"><span class="dot"></span> Phase finale · Verrouillage de l’accusation</p>
+        <h1>Dossier de synthèse</h1>
+        <p class="lead">Trois téléphones, trois jetons, un seul commanditaire. Composez le code de recoupement pour ouvrir le formulaire, puis répondez aux cinq questions de l’unité.</p>
+        <p class="dossier-progress" id="dossier-progress" role="status" aria-live="polite">Dossier verrouillé.</p>
+      </div>
+    </section>
+
+    <div class="wrap dossier-layout">
+
+      <!-- ================= Verrou ================= -->
+      <section class="lock-panel" id="lock-panel" aria-labelledby="lock-title">
+        <div class="lock-tokens" aria-hidden="true">
+          <span class="ltok ltok-a" id="ltok-a"><small>Jeton A</small><strong>?</strong></span>
+          <span class="ltok-sep">+</span>
+          <span class="ltok ltok-b" id="ltok-b"><small>Jeton B</small><strong>?</strong></span>
+          <span class="ltok-sep">+</span>
+          <span class="ltok ltok-c" id="ltok-c"><small>Jeton C</small><strong>?</strong></span>
+        </div>
+        <h2 id="lock-title">Code de recoupement</h2>
+        <p class="lock-text">Chaque téléphone saisi contient un fragment dans son application <strong>« Infos scellé »</strong> : un pour A, un pour B, un pour C. Assemblez-les dans l’ordre <strong>A → B → C</strong> pour former un code de six caractères.</p>
+        <form id="lock-form" class="lock-form" novalidate>
+          <label class="sr-only" for="lock-code">Code de recoupement</label>
+          <input type="text" id="lock-code" name="code" class="code-input" placeholder="••••••" maxlength="12" autocomplete="off" autocapitalize="characters" spellcheck="false" inputmode="text" aria-describedby="lock-msg">
+          <p class="form-msg" id="lock-msg" role="alert" aria-live="polite"></p>
+          <button type="submit" class="btn btn-primary">Déverrouiller le dossier</button>
+        </form>
+        <div class="lock-attempts" id="lock-attempts">Tentatives : 0</div>
+        <details class="hint-box">
+          <summary>Un coup de pouce ?</summary>
+          <p>Le code n’est pas un mot : ce sont les trois fragments mis bout à bout. Le premier commence par deux lettres, les deux suivants par deux chiffres chacun. Pensez à ouvrir l’application « Infos scellé » de chaque téléphone, pas seulement les messages.</p>
+        </details>
+      </section>
+
+      <!-- ================= Formulaire ================= -->
+      <section class="quiz-panel" id="quiz-panel" aria-labelledby="quiz-title" hidden>
+        <div class="quiz-head">
+          <p class="quiz-kicker">Dossier déverrouillé · Code <span id="unlocked-code">—</span></p>
+          <h2 id="quiz-title">Les cinq questions de l’unité</h2>
+          <p class="quiz-intro">Cochez une réponse par question. Vous pouvez vous tromper et recommencer : seul le nombre de tentatives est conservé, sur cet appareil.</p>
+        </div>
+        <form id="quiz-form" class="quiz-form" novalidate></form>
+        <div class="quiz-result" id="quiz-result" role="status" aria-live="polite" hidden></div>
+        <div class="quiz-actions">
+          <button type="submit" form="quiz-form" class="btn btn-primary" id="quiz-submit">Verrouiller mes réponses</button>
+          <button type="button" class="btn-quiet" id="quiz-reset">Effacer mes réponses</button>
+        </div>
+        <p class="quiz-attempts" id="quiz-attempts"></p>
+
+        <div class="reveal-box" id="reveal-box" hidden>
+          <button type="button" class="btn-quiet" id="reveal-btn" aria-expanded="false" aria-controls="solution-panel">Afficher la solution complète et la chronologie</button>
+        </div>
+
+        <article class="solution-panel" id="solution-panel" hidden aria-labelledby="solution-title"></article>
+      </section>
+
+      <!-- ================= Tableau blanc ================= -->
+      <section class="board-panel" aria-labelledby="board-title">
+        <div class="board-head">
+          <div>
+            <p class="quiz-kicker">Tableau blanc</p>
+            <h2 id="board-title">Vos notes d’enquête</h2>
+          </div>
+          <span class="board-save" id="board-save">Enregistré sur cet appareil</span>
+        </div>
+        <p class="board-intro">Un espace libre pour aligner les heures, les plaques, les voix et les hypothèses. Les notes sont conservées dans le navigateur de cet appareil et ne sont jamais envoyées.</p>
+        <label class="sr-only" for="board-text">Notes d’enquête</label>
+        <textarea id="board-text" class="board-text" rows="9" placeholder="Ex. : 22:36 sortie SC-404 porte Nord (CAM-12, Salins Environnement)…&#10;23:13 « Laissez-le. Tout se passe comme prévu. » → poste 4412&#10;SC-410 = leurre / SC-404 = ?"></textarea>
+        <div class="board-actions">
+          <button type="button" class="btn-quiet" id="board-clear">Effacer les notes</button>
+          <button type="button" class="btn-quiet danger" id="dossier-reset">Réinitialiser tout le dossier</button>
+        </div>
+      </section>
+
+      <p class="dossier-back"><a href="index.html#telephones">← Revenir aux téléphones</a> · <a href="sirene.html">Ouvrir le portail SIRENE</a> · <a href="regles.html">Relire les règles</a></p>
+    </div>
+  </main>
+
+  <footer class="mini-footer">
+    <div class="wrap">
+      <p><strong>L’Affaire du 404</strong> — dossier de synthèse fictif. Aucune donnée n’est envoyée : tout reste dans votre navigateur. <a href="index.html">Accueil</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/dossier.js"></script>
+</body>
+</html>
