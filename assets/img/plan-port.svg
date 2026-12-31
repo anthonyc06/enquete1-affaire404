@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 920" width="1400" height="920" role="img" aria-labelledby="plan-title plan-desc">
+<title id="plan-title">Plan de la zone portuaire — Port de Saint-Aubin</title>
+<desc id="plan-desc">Plan schématique : le Dépôt des Salins est hors de l’enceinte portuaire, au nord-ouest, sur la route de la Pointe. Le port comprend la porte Nord (CAM-12), le hangar Nord en zone 4, le quai 7 poste 3 (CAM-07) et la porte Sud.</desc>
+<defs>
+      <pattern id="watergrid" width="46" height="30" patternUnits="userSpaceOnUse">
+        <path d="M0 15 q11 -7 23 0 t23 0" fill="none" stroke="#7da6b8" stroke-width="1.6" opacity="0.55"/>
+      </pattern>
+      <pattern id="hatch" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+        <rect width="14" height="14" fill="#f3d47c"/>
+        <line x1="0" y1="0" x2="0" y2="14" stroke="#b58a1c" stroke-width="4"/>
+      </pattern>
+      <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <path d="M0 0 L10 5 L0 10 Z" fill="#b9771b"/>
+      </marker>
+    </defs>
+<rect width="1400" height="920" fill="#f7f2e7"/>
+<rect x="18" y="18" width="1364" height="884" fill="none" stroke="#1c2733" stroke-width="2.5"/>
+<line x1="18" y1="104" x2="1382" y2="104" stroke="#1c2733" stroke-width="1.6"/>
+<line x1="18" y1="830" x2="1382" y2="830" stroke="#1c2733" stroke-width="1.6"/>
+<text x="46" y="62" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-weight="800" fill="#1c2733" text-anchor="start" letter-spacing="0.4" >PORT DE SAINT-AUBIN — PLAN DE LA ZONE PORTUAIRE</text>
+<text x="47" y="90" font-family="Consolas, 'Courier New', monospace" font-size="19" font-weight="600" fill="#5b6673" text-anchor="start" >SIRENE · plan d’exploitation · édition novembre 2026 · échelle indicative</text>
+<text x="1354" y="60" font-family="Consolas, 'Courier New', monospace" font-size="28" font-weight="800" fill="#1f4e79" text-anchor="end" letter-spacing="4" >SIRENE</text>
+<text x="1354" y="88" font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="600" fill="#5b6673" text-anchor="end" >Dossier SA-2604 · pièce annexe</text>
+<rect x="1000" y="105" width="382" height="725" fill="#d5e6ec"/>
+<rect x="1000" y="105" width="382" height="725" fill="url(#watergrid)"/>
+<line x1="1000" y1="105" x2="1000" y2="830" stroke="#7da6b8" stroke-width="5"/>
+<text x="1138" y="596" font-family="Consolas, 'Courier New', monospace" font-size="34" font-weight="800" fill="#3f7186" text-anchor="middle" letter-spacing="5" >BASSIN</text>
+<text x="1138" y="638" font-family="Consolas, 'Courier New', monospace" font-size="34" font-weight="800" fill="#3f7186" text-anchor="middle" letter-spacing="5" >PORTUAIRE</text>
+<text x="1336" y="330" font-family="Consolas, 'Courier New', monospace" font-size="26" font-weight="700" fill="#3f7186" letter-spacing="6" text-anchor="middle" transform="rotate(90 1336 330)">CHENAL</text>
+<path d="M1056 478 l38 0 l-8 14 l-22 0 Z" fill="#ffffff" stroke="#7da6b8" stroke-width="2"/><line x1="1075" y1="478" x2="1075" y2="462" stroke="#7da6b8" stroke-width="2"/>
+<path d="M1186 752 l42 0 l-9 15 l-24 0 Z" fill="#ffffff" stroke="#7da6b8" stroke-width="2"/><line x1="1207" y1="752" x2="1207" y2="734" stroke="#7da6b8" stroke-width="2"/>
+<path d="M38 360 L980 360" fill="none" stroke="#b9771b" stroke-width="24" stroke-linecap="round"/>
+<path d="M300 360 L300 830" fill="none" stroke="#b9771b" stroke-width="24" stroke-linecap="round"/>
+<path d="M300 690 L508 690" fill="none" stroke="#b9771b" stroke-width="24" stroke-linecap="round"/>
+<path d="M740 360 L740 424" fill="none" stroke="#b9771b" stroke-width="24" stroke-linecap="round"/>
+<path d="M211 308 L211 360" fill="none" stroke="#b9771b" stroke-width="24" stroke-linecap="round"/>
+<path d="M38 360 L980 360" fill="none" stroke="#e7a33c" stroke-width="18" stroke-linecap="round"/>
+<path d="M300 360 L300 830" fill="none" stroke="#e7a33c" stroke-width="18" stroke-linecap="round"/>
+<path d="M300 690 L508 690" fill="none" stroke="#e7a33c" stroke-width="18" stroke-linecap="round"/>
+<path d="M740 360 L740 424" fill="none" stroke="#e7a33c" stroke-width="18" stroke-linecap="round"/>
+<path d="M211 308 L211 360" fill="none" stroke="#e7a33c" stroke-width="18" stroke-linecap="round"/>
+<path d="M38 360 L980 360" fill="none" stroke="#fff3d6" stroke-width="2.5" stroke-dasharray="12 12" opacity="0.9"/>
+<path d="M300 360 L300 830" fill="none" stroke="#fff3d6" stroke-width="2.5" stroke-dasharray="12 12" opacity="0.9"/>
+<path d="M300 690 L508 690" fill="none" stroke="#fff3d6" stroke-width="2.5" stroke-dasharray="12 12" opacity="0.9"/>
+<path d="M740 360 L740 424" fill="none" stroke="#fff3d6" stroke-width="2.5" stroke-dasharray="12 12" opacity="0.9"/>
+<path d="M211 308 L211 360" fill="none" stroke="#fff3d6" stroke-width="2.5" stroke-dasharray="12 12" opacity="0.9"/>
+<text x="410" y="340" font-family="'Segoe UI', Arial, 'Helvetica Neue', sans-serif" font-size="21" font-weight="800" fill="#8a5a12" text-anchor="middle" letter-spacing="2.0" >ROUTE DE LA POINTE</text>
+<text x="44" y="398" font-family="'Segoe UI', Arial, 'Helvetica Neue', sans-serif" font-size="19" font-weight="600" fill="#5b6673" text-anchor="start" >← Saint-Aubin · centre-ville</text>
+<path d="M640 360 L600 360" stroke="#b9771b" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M300 478 L300 518" stroke="#b9771b" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<path d="M430 690 L470 690" stroke="#b9771b" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<rect x="56" y="130" width="310" height="136" rx="8" fill="#efe4cc" stroke="#1f4e79" stroke-width="5"/>
+<rect x="180" y="212" width="62" height="52" fill="#1f4e79"/>
+<line x1="211" y1="212" x2="211" y2="264" stroke="#f7f2e7" stroke-width="4"/>
+<text x="211" y="172" font-family="Georgia, 'Times New Roman', serif" font-size="27" font-weight="800" fill="#1c2733" text-anchor="middle" letter-spacing="0.4" >DÉPÔT DES SALINS</text>
+<text x="211" y="199" font-family="'Segoe UI', Arial, 'Helvetica Neue', sans-serif" font-size="17" font-weight="600" fill="#5b6673" text-anchor="middle" >route de la Pointe · portail bleu</text>
+<rect x="56" y="274" width="310" height="34" rx="4" fill="#fde9c8" stroke="#b9771b" stroke-width="2"/>
+<text x="211" y="298" font-family="'Segoe UI', Arial, 'Helvetica Neue', sans-serif" font-size="18" font-weight="800" fill="#8a5a12" text-anchor="middle" letter-spacing="1.2" >HORS ENCEINTE PORTUAIRE</text>
+<rect x="70" y="442" width="190" height="76" rx="8" fill="#e8e2d3" stroke="#5b6673" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="100" y="492" font-family="Consolas, 'Courier New', monospace" font-size="40" font-weight="800" fill="#1f4e79" text-anchor="middle" >P</text>
+<text x="134" y="474" font-family="'Segoe UI', Arial, 'Helvetica Neue', sans-serif" font-size="21" font-weight="700" fill="#1c2733" text-anchor="start" >Aire de</text>
+<text x="134" y="500" font-family="'Segoe UI', Arial, 'Helvetica Neue', sans-serif" font-size="21" font-weight="700" fill="#1c2733" text-anchor="start" >covoiturage</text>
+<rect x="282" y="560" width="36" height="46" rx="6" fill="#b9771b"/>
+<rect x="288" y="567" width="24" height="16" rx="2" fill="#fff3d6"/>
+<text x="268" y="578" font-family="'Segoe UI', Arial, 'Helvetica Neue', sans-serif" font-size="24" font-weight="800" fill="#1c2733" text-anchor="end" >Station</text>
+<text x="268" y="606" font-family="'Segoe UI', Arial, 'Helvetica Neue', sans-serif" font-size="24" font-weight="800" fill="#1c2733" text-anchor="end" >du Pont</text>
+<rect x="520" y="420" width="480" height="380" fill="#f1ead9" stroke="none"/>
+<rect x="520" y="420" width="480" height="380" fill="none" stroke="#8c3a2c" stroke-width="6" stroke-dasharray="20 10" stroke-linecap="round"/>
+<text x="552" y="452" font-family="'Segoe UI', Arial, 'Helvetica Neue', sans-serif" font-size="20" font-weight="800" fill="#5b6673" text-anchor="start" letter-spacing="2.4" >ZONE 4</text>
+<rect x="552" y="462" width="196" height="122" rx="4" fill="#bdb6a7" stroke="#8f8878" stroke-width="4"/>
+<path d="M552 496 L650 462 L748 496 Z" fill="#cfc8b8" stroke="#8f8878" stroke-width="3"/>
+<text x="650" y="542" font-family="'Segoe UI', Arial, 'Helvetica Neue', sans-serif" font-size="27" font-weight="800" fill="#1c2733" text-anchor="middle" >HANGAR NORD</text>
+<text x="650" y="568" font-family="'Segoe UI', Arial, 'Helvetica Neue', sans-serif" font-size="17" font-weight="600" fill="#4a4438" text-anchor="middle" >accès réglementé</text>
+<rect x="840" y="596" width="160" height="204" rx="4" fill="#e8dec6" stroke="#8f8878" stroke-width="3"/>
+<text x="856" y="640" font-family="'Segoe UI', Arial, 'Helvetica Neue', sans-serif" font-size="32" font-weight="800" fill="#1c2733" text-anchor="start" letter-spacing="0.4" >QUAI 7</text>
+<text x="856" y="670" font-family="'Segoe UI', Arial, 'Helvetica Neue', sans-serif" font-size="22" font-weight="700" fill="#1c2733" text-anchor="start" letter-spacing="0.8" >POSTE 3</text>
+<rect x="872" y="690" width="92" height="54" rx="3" fill="url(#hatch)" stroke="#8a6a12" stroke-width="3"/>
+<text x="918" y="768" font-family="'Segoe UI', Arial, 'Helvetica Neue', sans-serif" font-size="16" font-weight="600" fill="#5b6673" text-anchor="middle" >emplacement</text>
+<text x="918" y="788" font-family="'Segoe UI', Arial, 'Helvetica Neue', sans-serif" font-size="16" font-weight="600" fill="#5b6673" text-anchor="middle" >conteneurs</text>
+<g transform="translate(978 634) rotate(135)"><rect x="-15" y="-9" width="22" height="18" rx="3" fill="#9e2b1f"/><path d="M7 -5 L21 -11 L21 11 L7 5 Z" fill="#9e2b1f"/><circle cx="-4" cy="0" r="3.2" fill="#f7f2e7"/></g><text x="962" y="608" font-family="'Segoe UI', Arial, 'Helvetica Neue', sans-serif" font-size="23" font-weight="800" fill="#9e2b1f" text-anchor="end" >CAM-07</text>
+<circle cx="1000" cy="600" r="6" fill="#8f8878"/>
+<circle cx="1000" cy="640" r="6" fill="#8f8878"/>
+<circle cx="1000" cy="680" r="6" fill="#8f8878"/>
+<circle cx="1000" cy="720" r="6" fill="#8f8878"/>
+<circle cx="1000" cy="760" r="6" fill="#8f8878"/>
+<rect x="714" y="415" width="52" height="12" fill="#f7f2e7"/>
+<rect x="714" y="413" width="7" height="16" fill="#8c3a2c"/><rect x="759" y="413" width="7" height="16" fill="#8c3a2c"/><line x1="721" y1="421" x2="759" y2="421" stroke="#8c3a2c" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="766" y="342" font-family="'Segoe UI', Arial, 'Helvetica Neue', sans-serif" font-size="27" font-weight="800" fill="#9e2b1f" text-anchor="start" letter-spacing="0.4" >PORTE NORD</text>
+<text x="766" y="388" font-family="'Segoe UI', Arial, 'Helvetica Neue', sans-serif" font-size="17" font-weight="600" fill="#5b6673" text-anchor="start" >sortie poids lourds</text>
+<g transform="translate(800 452) rotate(190)"><rect x="-15" y="-9" width="22" height="18" rx="3" fill="#9e2b1f"/><path d="M7 -5 L21 -11 L21 11 L7 5 Z" fill="#9e2b1f"/><circle cx="-4" cy="0" r="3.2" fill="#f7f2e7"/></g><text x="824" y="460" font-family="'Segoe UI', Arial, 'Helvetica Neue', sans-serif" font-size="24" font-weight="800" fill="#9e2b1f" text-anchor="start" >CAM-12</text>
+<rect x="514" y="664" width="12" height="52" fill="#f7f2e7"/>
+<rect x="512" y="664" width="16" height="7" fill="#8c3a2c"/><rect x="512" y="709" width="16" height="7" fill="#8c3a2c"/><line x1="520" y1="671" x2="520" y2="709" stroke="#8c3a2c" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="330" y="672" font-family="'Segoe UI', Arial, 'Helvetica Neue', sans-serif" font-size="27" font-weight="800" fill="#9e2b1f" text-anchor="start" letter-spacing="0.4" >PORTE SUD</text>
+<text x="322" y="730" font-family="'Segoe UI', Arial, 'Helvetica Neue', sans-serif" font-size="16" font-weight="600" fill="#5b6673" text-anchor="start" >accès véhicules — ticket</text>
+<rect x="532" y="612" width="300" height="108" rx="6" fill="#f7f2e7" stroke="#5b6673" stroke-width="2"/>
+<text x="548" y="640" font-family="'Segoe UI', Arial, 'Helvetica Neue', sans-serif" font-size="17.5" font-weight="700" fill="#1c2733" text-anchor="start" >Le Dépôt des Salins est hors</text>
+<text x="548" y="664" font-family="'Segoe UI', Arial, 'Helvetica Neue', sans-serif" font-size="17.5" font-weight="700" fill="#1c2733" text-anchor="start" >de l’enceinte portuaire, sur la</text>
+<text x="548" y="688" font-family="'Segoe UI', Arial, 'Helvetica Neue', sans-serif" font-size="17.5" font-weight="700" fill="#1c2733" text-anchor="start" >route de la Pointe,</text>
+<text x="548" y="712" font-family="'Segoe UI', Arial, 'Helvetica Neue', sans-serif" font-size="17.5" font-weight="700" fill="#1c2733" text-anchor="start" >portail bleu.</text>
+<g transform="translate(1288 184)"><circle r="40" fill="#f7f2e7" stroke="#1c2733" stroke-width="2.5"/><path d="M0 -30 L10 8 L0 0 L-10 8 Z" fill="#1c2733"/><path d="M0 -30 L0 0 L-10 8 Z" fill="#9e2b1f"/><text x="0" y="30" font-family="Consolas, 'Courier New', monospace" font-size="21" font-weight="800" fill="#1c2733" text-anchor="middle" >N</text></g>
+<line x1="46" y1="860" x2="62" y2="860" stroke="#8c3a2c" stroke-width="6" stroke-dasharray="8 5"/>
+<text x="74" y="866" font-family="'Segoe UI', Arial, 'Helvetica Neue', sans-serif" font-size="19" font-weight="600" fill="#1c2733" text-anchor="start" >Enceinte portuaire</text>
+<rect x="262" y="851" width="7" height="16" fill="#8c3a2c"/><rect x="307" y="851" width="7" height="16" fill="#8c3a2c"/><line x1="269" y1="859" x2="307" y2="859" stroke="#8c3a2c" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="320" y="866" font-family="'Segoe UI', Arial, 'Helvetica Neue', sans-serif" font-size="19" font-weight="600" fill="#1c2733" text-anchor="start" >Porte / accès contrôlé</text>
+<g transform="translate(560 857) rotate(0)"><rect x="-15" y="-9" width="22" height="18" rx="3" fill="#9e2b1f"/><path d="M7 -5 L21 -11 L21 11 L7 5 Z" fill="#9e2b1f"/><circle cx="-4" cy="0" r="3.2" fill="#f7f2e7"/></g>
+<text x="596" y="866" font-family="'Segoe UI', Arial, 'Helvetica Neue', sans-serif" font-size="19" font-weight="600" fill="#1c2733" text-anchor="start" >Caméra de vidéosurveillance</text>
+<line x1="884" y1="860" x2="932" y2="860" stroke="#e7a33c" stroke-width="12" stroke-linecap="round"/>
+<text x="944" y="866" font-family="'Segoe UI', Arial, 'Helvetica Neue', sans-serif" font-size="19" font-weight="600" fill="#1c2733" text-anchor="start" >Voirie</text>
+<rect x="46" y="880" width="38" height="22" fill="url(#hatch)" stroke="#8a6a12" stroke-width="2"/>
+<text x="94" y="898" font-family="'Segoe UI', Arial, 'Helvetica Neue', sans-serif" font-size="19" font-weight="600" fill="#1c2733" text-anchor="start" >Emplacement / portail bleu</text>
+<text x="400" y="898" font-family="'Segoe UI', Arial, 'Helvetica Neue', sans-serif" font-size="18" font-weight="600" fill="#5b6673" text-anchor="start" >Fond de plan indicatif — sans échelle</text>
+<text x="1354" y="898" font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="600" fill="#5b6673" text-anchor="end" >Document fictif — L’Affaire du 404</text>
+</svg>

@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relevé bancaire — Marchand Transit · L'Affaire du 404</title>
+<style>
+  :root {
+    --ink: #171b22;
+    --muted: #5a6270;
+    --line: #c9c3b4;
+    --line-dark: #8a8474;
+    --accent: #b45309;
+    --accent-2: #7c2d12;
+    --paper: #fbf8f1;
+    --credit: #1d5c3a;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: #d9d5cb; color: var(--ink);
+    font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+    font-size: 10pt; line-height: 1.45;
+  }
+  .toolbar { display: flex; justify-content: center; gap: 10px; padding: 14px 10px 0; }
+  .toolbar button {
+    font: inherit; font-weight: 700; cursor: pointer; padding: 9px 20px; border-radius: 999px;
+    border: 1px solid #171b22; background: #171b22; color: #fff;
+  }
+  .sheet {
+    width: 210mm; min-height: 297mm; margin: 12px auto; padding: 12mm 14mm 10mm;
+    background: var(--paper); box-shadow: 0 8px 30px rgba(0, 0, 0, .22);
+    position: relative; overflow: hidden; display: flex; flex-direction: column;
+  }
+  .doc-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; border-bottom: 2.5px solid var(--ink); padding-bottom: 9px; margin-bottom: 12px; }
+  .doc-head .org { font-size: 8pt; letter-spacing: 1.5px; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+  .doc-head h1 { margin: 3px 0 0; font-family: Georgia, "Times New Roman", serif; font-size: 24pt; line-height: 1.02; letter-spacing: -.4px; }
+  .doc-head h1 small { display: block; font-family: "Segoe UI", Arial, sans-serif; font-size: 8pt; font-weight: 600; letter-spacing: 1.3px; text-transform: uppercase; color: var(--accent); margin-top: 5px; }
+  .doc-ref { text-align: right; font-size: 8pt; line-height: 1.55; color: var(--muted); white-space: nowrap; }
+  .doc-ref strong { color: var(--ink); }
+  .doc-ref .stamp { display: inline-block; margin-top: 6px; padding: 2px 8px; border: 1.5px solid var(--accent-2); color: var(--accent-2); border-radius: 3px; font-weight: 800; letter-spacing: 1.1px; font-size: 7.5pt; transform: rotate(-2deg); }
+
+  .account { display: grid; grid-template-columns: 1.25fr 1fr; gap: 12px; margin-bottom: 12px; }
+  .box { border: 1px solid var(--line-dark); border-radius: 3px; padding: 8px 11px; background: #fffdf8; }
+  .box h2 { margin: 0 0 4px; font-size: 7.4pt; letter-spacing: 1.2px; text-transform: uppercase; color: var(--muted); }
+  .box p { margin: 0; line-height: 1.5; }
+  .box .big { font-family: Georgia, "Times New Roman", serif; font-size: 15pt; font-weight: 700; }
+  .box .iban { font-family: Consolas, "Courier New", monospace; font-size: 9pt; letter-spacing: .3px; }
+  .box .muted { color: var(--muted); font-size: 8.2pt; }
+
+  table { width: 100%; border-collapse: collapse; font-size: 8.8pt; }
+  th { text-align: left; font-size: 7.2pt; letter-spacing: .8px; text-transform: uppercase; color: var(--muted); padding: 5px 6px; border-bottom: 1.5px solid var(--line-dark); background: #efe9dc; }
+  td { padding: 6px 6px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.45; }
+  th.num, td.num { text-align: right; white-space: nowrap; font-family: Consolas, "Courier New", monospace; font-size: 8.6pt; }
+  td.date { white-space: nowrap; font-family: Consolas, "Courier New", monospace; }
+  td .ref { display: block; color: var(--muted); font-size: 7.6pt; }
+  tr.credit td.num.amt { color: var(--credit); font-weight: 700; }
+  tr.highlight td { background: #fff3cf; }
+  tr.highlight td.amt { font-weight: 800; }
+  tr.total td { border-top: 2px solid var(--ink); border-bottom: none; font-weight: 700; }
+  .solde-final { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-top: 10px; padding: 9px 12px; border: 1.5px solid var(--ink); background: #fff; }
+  .solde-final span { font-size: 8.2pt; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+  .solde-final strong { font-family: Georgia, "Times New Roman", serif; font-size: 17pt; }
+  .note { margin-top: 10px; font-size: 8pt; color: var(--muted); line-height: 1.5; }
+  .note strong { color: var(--ink); }
+
+  @page { size: A4; margin: 0; }
+  @media print {
+    body { background: #fff; }
+    .toolbar { display: none !important; }
+    .sheet { width: 210mm; min-height: 0; margin: 0; box-shadow: none; }
+    * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+  }
+  @media screen and (max-width: 820px) {
+    .sheet { width: auto; min-height: 0; margin: 10px; padding: 18px 14px; }
+    .doc-head { flex-direction: column; }
+    .doc-ref { text-align: left; white-space: normal; }
+    .account { grid-template-columns: 1fr; }
+    table { font-size: 8pt; }
+    td, th { padding: 5px 3px; }
+  }
+</style>
+</head>
+<body>
+  <div class="toolbar"><button type="button" onclick="window.print()">Imprimer / enregistrer en PDF</button></div>
+
+  <section class="sheet">
+    <header class="doc-head">
+      <div>
+        <div class="org">Banque des Deux-Ports · Réseau Côtes &amp; Marais</div>
+        <h1>Relevé de compte professionnel<small>Pièce saisie SA-2604-A · téléphone de Léa Marchand</small></h1>
+      </div>
+      <div class="doc-ref">
+        <strong>Relevé n° 2026-11-0442</strong><br>
+        Période : 1<sup>er</sup> → 14 novembre 2026<br>
+        Arrêté au 14/11/2026 · édité le 15/11/2026<br>
+        <span class="stamp">Document fictif</span>
+      </div>
+    </header>
+
+    <div class="account">
+      <div class="box">
+        <h2>Titulaire du compte</h2>
+        <p><strong>MARCHAND TRANSIT</strong> — entreprise individuelle<br>
+        Mme Léa Marchand<br>
+        14 rue des Tanneurs — 17400 Saint-Aubin</p>
+      </div>
+      <div class="box">
+        <h2>Compte</h2>
+        <p><span class="iban">FR76 3000 4008 1200 0040 4417 912</span><br>
+        <span class="muted">Compte professionnel · EUR · carte rattachée •••• 4417</span></p>
+      </div>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Opération</th>
+          <th>Référence</th>
+          <th class="num">Débit (€)</th>
+          <th class="num">Crédit (€)</th>
+          <th class="num">Solde (€)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="date">31/10</td>
+          <td><strong>Solde précédent</strong></td>
+          <td><span class="ref">report à nouveau</span></td>
+          <td class="num"></td>
+          <td class="num"></td>
+          <td class="num amt">2 314,58</td>
+        </tr>
+        <tr class="credit">
+          <td class="date">02/11</td>
+          <td>Virement reçu — TRANSIT OCÉAN SAS</td>
+          <td><span class="ref">Facture MT-0917</span></td>
+          <td class="num"></td>
+          <td class="num amt">1 250,00</td>
+          <td class="num amt">3 564,58</td>
+        </tr>
+        <tr>
+          <td class="date">04/11</td>
+          <td>Prélèvement — Loyer local commercial</td>
+          <td><span class="ref">Novembre 2026</span></td>
+          <td class="num amt">420,00</td>
+          <td class="num"></td>
+          <td class="num amt">3 144,58</td>
+        </tr>
+        <tr>
+          <td class="date">06/11</td>
+          <td>Carte •••• 4417 — Station-service RN 12</td>
+          <td><span class="ref">Carburant</span></td>
+          <td class="num amt">58,30</td>
+          <td class="num"></td>
+          <td class="num amt">3 086,28</td>
+        </tr>
+        <tr>
+          <td class="date">09/11</td>
+          <td>Prélèvement — Assurance flotte professionnelle</td>
+          <td><span class="ref">Contrat AUTO-2261</span></td>
+          <td class="num amt">118,60</td>
+          <td class="num"></td>
+          <td class="num amt">2 967,68</td>
+        </tr>
+        <tr>
+          <td class="date">10/11</td>
+          <td>Prélèvement — Téléphonie professionnelle</td>
+          <td><span class="ref">Forfait novembre</span></td>
+          <td class="num amt">29,99</td>
+          <td class="num"></td>
+          <td class="num amt">2 937,69</td>
+        </tr>
+        <tr class="credit">
+          <td class="date">12/11</td>
+          <td>Virement reçu — TRANSPORT LITTORAL</td>
+          <td><span class="ref">Dossier 2261</span></td>
+          <td class="num"></td>
+          <td class="num amt">780,00</td>
+          <td class="num amt">3 717,69</td>
+        </tr>
+        <tr>
+          <td class="date">12/11</td>
+          <td>Carte •••• 4417 — Fournitures de bureau</td>
+          <td><span class="ref">Papeterie du Port</span></td>
+          <td class="num amt">18,45</td>
+          <td class="num"></td>
+          <td class="num amt">3 699,24</td>
+        </tr>
+        <tr class="credit highlight">
+          <td class="date">13/11</td>
+          <td><strong>Virement instantané reçu — LE CONSERVATEUR</strong></td>
+          <td><span class="ref">Libellé : AVANCE LOT 404 · 21:37</span></td>
+          <td class="num"></td>
+          <td class="num amt">5 000,00</td>
+          <td class="num amt">8 699,24</td>
+        </tr>
+        <tr class="total">
+          <td></td>
+          <td>Totaux de la période</td>
+          <td></td>
+          <td class="num amt">645,34</td>
+          <td class="num amt">7 030,00</td>
+          <td class="num"></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="solde-final">
+      <span>Solde créditeur au 14/11/2026</span>
+      <strong>8 699,24 €</strong>
+    </div>
+
+    <p class="note">
+      <strong>Observations :</strong> le virement instantané du 13/11/2026 à 21:37 (5 000,00 €) porte le libellé « AVANCE LOT 404 » ;
+      l’émetteur déclaré est « LE CONSERVATEUR ». Aucune autre opération n’est enregistrée entre le 13/11 à 21:37 et l’arrêté du 14/11/2026 à 23:59.
+      Aucun autre mouvement n’est enregistré sur cette période.
+      Document fictif produit pour le jeu « L’Affaire du 404 » — ne constitue pas un relevé bancaire réel.
+    </p>
+  </section>
+</body>
+</html>
